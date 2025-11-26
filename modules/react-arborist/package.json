@@ -1,6 +1,6 @@
 {
-  "name": "react-arborist",
-  "version": "3.4.0",
+  "name": "@hogartrabe/react-arborist-vrh",
+  "version": "3.4.2",
   "license": "MIT",
   "source": "src/index.ts",
   "main": "dist/main/index.js",
@@ -22,10 +22,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/brimdata/react-arborist.git"
+    "url": "https://github.com/hogartr/react-arborist.git"
   },
   "homepage": "https://react-arborist.netlify.app",
-  "bugs": "https://github.com/brimdata/react-arborist/issues",
+  "bugs": "https://github.com/hogartr/react-arborist/issues",
   "keywords": [
     "react",
     "arborist",
